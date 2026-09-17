@@ -1,0 +1,14 @@
+{
+    "version": "1.0.0",
+    "plugins": [
+        {
+            "name": "indian-law",
+            "description": "Indian civil, criminal, and Hindu family law assistant: statute lookup, pleading drafts, and procedure guidance grounded in official source text.",
+            "source": {
+                "source": "local",
+                "path": "."
+            },
+            "version": "0.1.0"
+        }
+    ]
+}

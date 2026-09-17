@@ -1,0 +1,19 @@
+{
+    "name": "indian-law",
+    "version": "0.1.0",
+    "description": "Indian civil and criminal law assistant: looks up BNS/BNSS/BSA (and their IPC/CrPC/Evidence Act predecessors) from official source text, drafts pleadings using Delhi court formats, and explains criminal and civil procedure step by step, grounded in official government text and Delhi University LL.B. course material.",
+    "author": {
+        "name": "Kshitiz Trivedi"
+    },
+    "keywords": [
+        "indian-law",
+        "bns",
+        "bnss",
+        "bsa",
+        "ipc",
+        "crpc",
+        "civil-procedure",
+        "pleadings",
+        "drafting"
+    ]
+}
