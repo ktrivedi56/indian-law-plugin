@@ -36,6 +36,9 @@ All under this plugin's `data/text/` (plain text extracted from the PDFs in `sou
 | `statutes/hindu-family-law/HinduAdoptionsMaintenanceAct_1956.txt` | **Empty — do not use.** The source PDF (Assam Legislative Department) is a scan with no text layer, and no OCR tool was available when this plugin was built. Read `sources/statutes/hindu-family-law/HinduAdoptionsMaintenanceAct_1956.pdf` directly with the Read tool instead (it renders PDF pages as images, so this still works) when you need Hindu Adoptions and Maintenance Act text. |
 | `statutes/hindu-family-law/HinduMinorityGuardianshipAct_1956.txt` | **Not the Act.** This is a Madhya Pradesh State Judicial Academy topical case-law digest on Hindu Minority and Guardianship Act subjects (guardianship of joint family property, natural guardian's powers, custody/welfare principles) — genuinely useful for real, correctly-cited case law (e.g. *Gaurav Nagpal v. Sumedha Nagpal*, *Githa Hariharan v. RBI*, *Nil Ratan Kundu v. Abhijit Kundu*, *Roxann Sharma v. Arun Sharma*, *Surya Vadanan v. State of T.N.*), but it does not contain the Act's own section text — no bare-act source for this Act is bundled. If you need the actual wording of a specific HMGA section, say so plainly and use a web tool if available rather than reciting a remembered section number as fact. |
 | `statutes/hindu-family-law/GuardiansAndWardsAct_1890.txt` | Guardians and Wards Act, 1890 — full text, confirmed clean (general guardianship/custody law; supplements the Hindu Minority and Guardianship Act) |
+| `coursematerial/LB104_LawOfCrimes1_BNS_2026.txt` | DU LL.B. syllabus for BNS substantive criminal law (Law of Crimes-I) — same syllabus + curated case-law format as LB203, but for BNS offences (general exceptions, offences against the body, property, etc.) rather than BNSS procedure |
+| `coursematerial/LB105_FamilyLaw1_2023.txt` | DU LL.B. syllabus for Family Law-I. **Only Units I–V (marriage, matrimonial remedies, maintenance, adoption, and minority/guardianship under Hindu law) are in scope for this plugin.** Units VI onward are Muslim personal law — don't use them; this plugin covers Hindu law only. Confirms *Githa Hariharan v. RBI* as the leading HMGA case. |
+| `coursematerial/LB202_FamilyLaw2_2022.txt` | DU LL.B. syllabus for Family Law-II — **Topics 1–7 (Joint Hindu Family/coparcenary, alienation, partition, and Hindu Succession Act topics including succession to male/female intestates and a Hindu woman's estate) are in scope; the file is then explicitly headed "PART – C: MUSLIM LAW" for Topics 8–10 (gifts, wills, inheritance) — don't use that part.** This is the best-grounded case-law source for the Hindu Succession Act 2005 amendment: it includes *Vineeta Sharma v. Rakesh Sharma* (the Supreme Court decision that settled the amendment's retrospective application to coparcenary rights regardless of when the father died) and *Sujata Sharma v. Manu Gupta* (eldest daughter's right to be karta) — cite these by the exact citation given in the file, don't substitute a citation from memory even if it looks more familiar. |
 
 The full bare-act PDFs and DU course PDFs are in `sources/` if you need to open the
 original for a page image or a provision the text extraction may have garbled.
@@ -137,6 +140,17 @@ during build that the bundled base file still shows the pre-amendment wording. T
 - **Amended §30** to gender-neutral language
 - **Amended the Schedule's Class I heirs** to add several descendants through
   pre-deceased daughters
+
+`coursematerial/LB202_FamilyLaw2_2022.txt` (Topics 4–6, Hindu-law portion only — see
+its row above) gives you real, correctly-cited case law reinforcing this: *Vineeta
+Sharma v. Rakesh Sharma* is the Supreme Court decision that settled the amendment's
+retrospective effect (a daughter is a coparcener by birth regardless of whether her
+father was alive on 9 September 2005), and *Sujata Sharma v. Manu Gupta* recognizes an
+eldest daughter's right to be karta of the joint family. Cite these using the exact
+citation given in that file rather than a citation you recall, even if the one you
+recall looks more standard — case citations in DU-edited course material can differ in
+format from how a reporter is commonly cited elsewhere, and the file is the source of
+truth here, not memory.
 
 Before answering any question about coparcenary property, a daughter's or widow's
 inheritance rights, or Schedule Class I heirs, read both files together:

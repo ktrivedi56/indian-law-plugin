@@ -22,8 +22,10 @@ something isn't in those sources or couldn't be fully verified.
 |---|---|---|
 | Bare acts (criminal) | BNS 2023, BNSS 2023, BSA 2023 (full official text) | mha.gov.in (BNS, BSA), prsindia.org (BNSS) |
 | Official crosswalks | BNS↔IPC, BNSS↔CrPC, BSA↔Indian Evidence Act correspondence tables | bprd.nic.in (Bureau of Police Research & Development, MHA) |
-| Course material | LB-201 (Evidence/BSA), LB-203 (Crimes-II/BNSS), LB-302 (CPC & Limitation), LB-502 (Drafting, Pleading & Conveyance) — DU LL.B. 2025 syllabi with curated Supreme Court case citations and real pleading templates | lawfaculty.du.ac.in |
-| Hindu family law | Hindu Marriage Act 1955 (clean, verified), Hindu Succession Act 1956 + its 2005 Amendment Act (both needed together — see limitations), Guardians and Wards Act 1890 (clean, verified) | familycourts.mphc.gov.in (Madhya Pradesh High Court), sclsc.gov.in (Supreme Court Legal Services Committee), cra.tn.gov.in (Tamil Nadu govt) |
+| Course material — civil/criminal procedure | LB-201 (Evidence/BSA), LB-203 (Crimes-II/BNSS), LB-104 (Crimes-I/BNS), LB-302 (CPC & Limitation), LB-502 (Drafting, Pleading & Conveyance) — DU LL.B. syllabi with curated Supreme Court case citations and real pleading templates | lawfaculty.du.ac.in |
+| Course material — Hindu family law | LB-105 (Family Law-I) and LB-202 (Family Law-II) — **Hindu-law units only** (marriage, matrimonial remedies, maintenance, adoption, minority/guardianship, joint family/coparcenary, partition, and Hindu Succession Act topics); both also contain Muslim personal law sections that are explicitly out of scope for this plugin and not used | lawfaculty.du.ac.in |
+| Course material — drafting substance | LB-204 (Property Law), LB-102 (Contract), LB-301 (Constitutional Law-I, structure/federalism — not fundamental rights) — supplementary case law for conveyancing and agreement drafting; LB-106 (Jurisprudence-I) is bundled but only marginally useful for drafting | lawfaculty.du.ac.in |
+| Hindu family law — bare acts | Hindu Marriage Act 1955 (clean, verified), Hindu Succession Act 1956 + its 2005 Amendment Act (both needed together — see limitations), Guardians and Wards Act 1890 (clean, verified) | familycourts.mphc.gov.in (Madhya Pradesh High Court), sclsc.gov.in (Supreme Court Legal Services Committee), cra.tn.gov.in (Tamil Nadu govt) |
 | Hindu family law — degraded | Hindu Adoptions and Maintenance Act 1956 (source is a scanned PDF with no text layer — unusable as bundled text, open the source PDF directly instead); "Hindu Minority and Guardianship Act" file is actually a Madhya Pradesh State Judicial Academy case-law digest on that Act's subjects, not the Act itself | legislative.assam.gov.in, familycourts.mphc.gov.in |
 
 All of it is public, official, or academic material — no proprietary or paywalled
@@ -89,6 +91,15 @@ the repo root.
   Madhya Pradesh State Judicial Academy case-law digest on that Act's subject matter —
   useful for real case citations, but it doesn't contain the Act's own section text. No
   bare-act source for this Act is bundled.
+- **LB-105 and LB-202 are scoped to their Hindu-law units only.** Both course files
+  also contain Muslim personal law material (marriage, divorce, maintenance, gifts,
+  wills, inheritance) — this plugin covers Hindu family law only, so those sections are
+  bundled but deliberately not used by any skill.
+- **The drafting-substance files have narrower fit than their subject names suggest.**
+  LB-301 (Constitutional Law-I) covers Union/State structure and federalism, not
+  fundamental rights — limited use for writ petitions specifically. LB-106
+  (Jurisprudence-I) is legal theory, not drafting-relevant case law, and is the least
+  useful of the bundled files for actually drafting a document.
 - **No live case-law database.** Case citations come only from the curated DU syllabus
   lists and the MP Judicial Academy digest bundled here. Anything outside those lists
   is explicitly flagged as unverified rather than answered from memory — but that also

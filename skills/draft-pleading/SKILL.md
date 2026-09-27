@@ -16,6 +16,36 @@ general knowledge of Indian civil/criminal procedure, which is more likely to mi
 convention (verification clause wording, cause-title layout, court-fee schedule
 reference) that local practice expects.
 
+## Supplementary substantive-law grounding
+
+The LB502 templates give you the *form*. For the *substance* behind certain document
+types, these additional bundled DU course files give real, correctly-cited case law —
+use them when a draft needs more than the template's boilerplate to be actually sound,
+not as a substitute for the template itself:
+
+- **Conveyancing documents (sale deed, lease deed, gift deed, mortgage, agreement for
+  sale)**: `data/text/coursematerial/LB204_PropertyLaw_2022.txt` covers exactly this —
+  transfer of property, conditional transfers, vested/contingent interests, mortgages,
+  leases and licenses, and gifts, each with governing Transfer of Property Act sections
+  and cases. If a conveyancing draft needs a clause reflecting a real legal
+  requirement (e.g. what makes a gift valid, what a valid mortgage requires), check
+  here rather than drafting from general knowledge of property law.
+- **Agreements generally**: `data/text/coursematerial/LB102_LawOfContract_2023.txt`
+  covers contract formation, essential validity requirements, breach, and remedies —
+  useful grounding for agreement-for-sale or other contractual drafting.
+- **Writ petitions**: `data/text/coursematerial/LB301_ConstitutionalLaw1_2022.txt`
+  covers the Union/State structure, legislative competence, and judiciary — it does
+  **not** cover fundamental rights (that's Constitutional Law-II, not bundled here), so
+  its actual usefulness for a writ petition asserting a fundamental-rights violation is
+  limited. Don't overstate what this file grounds; for most writ petitions the LB502
+  template plus statute-lookup's approach to the specific right/statute in question
+  will matter more.
+- **Jurisprudence** (`data/text/coursematerial/LB106_JurisprudenceI_LegalMethod.txt`)
+  is bundled but is the least directly useful of these for drafting — it's legal theory
+  and sources of law, not drafting-relevant case law. Don't reach for it unless a
+  question is genuinely about legal method or interpretation, not about drafting a
+  specific document.
+
 ## Before drafting, get the facts you need
 
 Don't guess case-specific facts. If the user hasn't given you enough to fill the
